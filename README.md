@@ -90,7 +90,7 @@ order_routing_api/
 
 ```bash
 git clone https://github.com/Nareshk-97/Furnishka-Order-Routing-API.git
-cd order_routing_api
+cd Furnishka-Order-Routing-API
 ```
 
 ### Step 2: Create a Virtual Environment
